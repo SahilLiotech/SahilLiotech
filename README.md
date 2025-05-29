@@ -1,5 +1,8 @@
 <h1 align="center">Hi 👋, I'm Sahil Pathan</h1>
-<h3 align="center">A Passionate Flutter Developer from India 🇮🇳</h3>
+<h3 align="center">
+  A Passionate Flutter Developer from India <img src="https://flagcdn.com/w40/in.png" width="20"/>
+</h3>
+
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=4000&pause=1000&center=true&vCenter=true&width=435&lines=Flutter+Developer;Open+Source+Contributor;Loves+Mobile+UI+and+UX" alt="Typing SVG" />
