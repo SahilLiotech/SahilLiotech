@@ -66,11 +66,6 @@ An offline-first notes app with rich text, a split view for tablets, and AI that
 
 [View the code](https://github.com/SahilLiotech/Notes-App) · [Download for Android](https://github.com/SahilLiotech/Notes-App/releases/latest)
 
-### Also on my GitHub
-
-- **[Spend Smart](https://github.com/SahilLiotech/Spend-Smart)**: an expense tracker built with BLoC/Cubit, Clean Architecture and Firebase
-- **[Smart Post](https://github.com/SahilLiotech/smart-post-assignment)**: a social content app with custom animations made without third-party animation libraries
-
 ## Toolbox
 
 | Where I use it | Tools |
